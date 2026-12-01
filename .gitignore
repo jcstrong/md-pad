@@ -1,0 +1,13 @@
+# 运行时数据：用户文档（私密内容），绝不入库
+data/
+
+# 日志
+*.log
+
+# 构建产物（由 assemble.py 从 src/ 生成）
+index.html
+
+# 系统与 Python 缓存
+.DS_Store
+__pycache__/
+*.pyc
